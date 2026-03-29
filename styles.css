@@ -1,0 +1,126 @@
+
+body {
+    font-family: sans-serif;
+    background: #f0f0f0;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 50px;
+}
+
+#board {
+    width: 600px;
+    height: 600px;
+    transform: translateX(-50%);
+    left: 50%;
+    position: absolute;
+    z-index: 1;
+}
+
+#boardImage {
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+    position: absolute;
+}
+
+#redTray,
+#blueTray {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    pointer-events: none;
+    width: 90%;
+    max-width: 600px;
+    z-index: 2;
+    border: 2px solid;
+    height: 50px;
+    border-radius: 10px;
+}
+
+#redTray {
+    top: -27px;
+}
+
+#blueTray {
+    bottom: -27px;
+}
+
+.redTrayighlight {
+    box-shadow: 0 0 10px 4px #d22;
+}
+
+.blueTrayighlight {
+    box-shadow: 0 0 10px 4px #22d;
+}
+
+.tray-pin,
+.tray-piece {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0 0 3px rgba(0,0,0,.4);
+}
+
+.tray-pin.red,
+.tray-piece.red { background: #d22; }
+.tray-pin.blue,
+.tray-piece.blue { background: #22d; }
+
+.pos {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    cursor: pointer;
+}
+
+#positions {
+    margin-left: -20px;
+    margin-top: -20px;
+    width: 600px;
+    left: 50%;
+    z-index: 100;
+    position: absolute;
+    transform: translate(-50%);
+}
+
+.pos.highlight {
+    outline: 3px solid yellow;
+    border-radius: 50%;
+}
+
+.piece {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    transition: transform 0.35s ease;     /* <-- animation */
+}
+
+#pieces {
+    margin-left: -20px;
+    margin-top: -20px;
+    left: 50%;
+    width: 600px;
+    z-index: 10;
+    position: absolute;
+    transform: translateX(-50%);
+}
+
+.piece.red { background: #d22; }
+.piece.blue { background: #22d; }
+
+.piece.selected {
+    box-shadow: 0 0 10px 4px gold;
+}
+
+.piece.taken {
+    opacity: 0;
+    transition: opacity 300ms ease;
+}

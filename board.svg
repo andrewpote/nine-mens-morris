@@ -1,0 +1,20 @@
+
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+
+  <rect x="50" y="50" width="500" height="500"
+        stroke="black" fill="none" stroke-width="4"/>
+
+  <rect x="120" y="120" width="360" height="360"
+        stroke="black" fill="none" stroke-width="4"/>
+
+  <rect x="190" y="190" width="220" height="220"
+        stroke="black" fill="none" stroke-width="4"/>
+
+  <!-- connectors -->
+  <line x1="300" y1="50" x2="300" y2="190" stroke="black" stroke-width="4"/>
+  <line x1="300" y1="410" x2="300" y2="550" stroke="black" stroke-width="4"/>
+
+  <line x1="50" y1="300" x2="190" y2="300" stroke="black" stroke-width="4"/>
+  <line x1="410" y1="300" x2="550" y2="300" stroke="black" stroke-width="4"/>
+
+</svg>
